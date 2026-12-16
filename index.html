@@ -264,6 +264,19 @@
             margin-bottom: 0.5rem;
         }
 
+        .card:focus-visible { outline: 3px solid var(--accent-gold); outline-offset: 4px; }
+
+        @media (max-width: 600px) {
+            .container { padding: 0 1rem; }
+            .header-inner { height: auto; min-height: 76px; padding-top: 0.75rem; padding-bottom: 0.75rem; }
+            .header-meta { display: none; }
+            .hero { padding: 3.5rem 0; }
+            .hero h1 { font-size: 2rem; }
+            .dashboard { padding: 1.5rem 1rem 2rem; margin-top: -1rem; }
+            .grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+            .card { padding: 1.4rem; }
+        }
+
     </style>
 </head>
 <body>
@@ -298,7 +311,7 @@
     <main class="dashboard container">
         <div class="grid">
             
-            <a href="wiki.html" class="card wiki">
+            <a href="./wiki/" class="card wiki">
                 <div>
                     <div style="display:flex; justify-content:space-between;">
                         <span class="card-icon">📚</span>
@@ -310,7 +323,7 @@
                 <span class="btn-link">Eintrag lesen &rarr;</span>
             </a>
 
-            <a href="ngl.html" class="card tabloid">
+            <a href="./stimme/" class="card tabloid">
                 <div>
                     <div style="display:flex; justify-content:space-between;">
                         <span class="card-icon">📰</span>
@@ -322,19 +335,19 @@
                 <span class="btn-link">Zeitung aufschlagen &rarr;</span>
             </a>
 
-            <a href="bmi.html" class="card enemy">
+            <a href="./bmi/" class="card enemy">
                 <div>
                     <div style="display:flex; justify-content:space-between;">
                         <span class="card-icon">🇦🇹</span>
                         <span class="tag">Feindbeobachtung</span>
                     </div>
-                    <h3>Außenministerium Wien</h3>
+                    <h3>Innenministerium Wien (BMI)</h3>
                     <p>Zugriff auf Server des österreichischen Innenministeriums (BMI). Analyse der dort verbreiteten "Faktenchecks" und Desinformationen.</p>
                 </div>
                 <span class="btn-link">Feindpropaganda ansehen &rarr;</span>
             </a>
 
-            <a href="glbf.html" class="card rebel">
+            <a href="./glbf/" class="card rebel">
                 <div>
                     <div style="display:flex; justify-content:space-between;">
                         <span class="card-icon">💀</span>
@@ -346,16 +359,28 @@
                 <span class="btn-link">Verbindung herstellen &rarr;</span>
             </a>
 
-            <a href="cover.html" class="card official">
+            <a href="./ministerium/" class="card official">
                 <div>
                     <div style="display:flex; justify-content:space-between;">
-                        <span class="card-icon">🎨</span>
-                        <span class="tag">Kultur</span>
+                        <span class="card-icon">🏛️</span>
+                        <span class="tag">Regierung</span>
                     </div>
-                    <h3>Design Entwürfe</h3>
-                    <p>Visuelle Konzepte für das Staatsmanifest "Das Fürstentum im Schatten". Buchcover-Variationen von Historisch bis Dystopisch.</p>
+                    <h3>Außenministerium</h3>
+                    <p>Das offizielle Außenministerium des Königreichs. Diplomatie, historische Dokumente, Visa und staatliches Meldeportal.</p>
                 </div>
-                <span class="btn-link">Galerie öffnen &rarr;</span>
+                <span class="btn-link">Ministerium besuchen &rarr;</span>
+            </a>
+
+            <a href="./ngo/" class="card enemy">
+                <div>
+                    <div style="display:flex; justify-content:space-between;">
+                        <span class="card-icon">🌍</span>
+                        <span class="tag">Zivilgesellschaft</span>
+                    </div>
+                    <h3>Alpen ohne Grenzen</h3>
+                    <p>Die NGO für Menschenrechte in Vorarlberg. Berichte und Informationen aus der Perspektive der Zivilgesellschaft.</p>
+                </div>
+                <span class="btn-link">NGO besuchen &rarr;</span>
             </a>
 
         </div>
@@ -366,8 +391,7 @@
             <div class="footer-logo">Krone Großliechtenstein</div>
             <p>Offizielles Regierungsportal. Zugriff protokolliert.</p>
             <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.6;">
-                Für die vollständige Erfahrung stellen Sie sicher, dass alle HTML-Dateien<br>
-                (wiki.html, ngl.html, bmi.html, glbf.html, cover.html) im selben Ordner liegen.
+                Zentraler Zugang zu den digitalen Portalen Großliechtensteins.
             </p>
         </div>
     </footer>
